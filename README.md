@@ -2,6 +2,7 @@
 
 A collection of practical exercises for learning programming and industrial software development. The repository is organized by training phase, moving from C++ and C# fundamentals into data access, industrial communications, HMI/SCADA, and background services.
 
+Traccia e spiegazioni nel pdf.
 ## What you'll find
 
 | Area | Project(s) | Focus |
